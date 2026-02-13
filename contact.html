@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Book a test drive with BMW. Fill out the form and experience the ultimate driving machine.">
+    <title>Book a Test Drive — BMW</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-accent">B</span>MW
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="models.html">Models</a>
+                <a href="model.html">M5 Detail</a>
+                <a href="configurator.html">Configurator</a>
+                <a href="contact.html" class="active">Test Drive</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Book a Test Drive</h1>
+            <span class="accent-line"></span>
+            <p>Experience the thrill of BMW first-hand. Fill out the form below and we'll arrange your test drive.</p>
+        </div>
+    </div>
+
+    <!-- Contact Form -->
+    <section class="section">
+        <div class="container">
+            <div class="form-card fade-in" id="formCard">
+                <h2>Your Details</h2>
+                <p>All fields marked are required. We'll get back to you within 24 hours.</p>
+
+                <form id="testDriveForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" placeholder="John" required>
+                            <span class="error-msg" id="firstNameError">Please enter your first name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" placeholder="Doe" required>
+                            <span class="error-msg" id="lastNameError">Please enter your last name.</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="john.doe@example.com" required>
+                        <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="+1 (555) 123-4567" required>
+                        <span class="error-msg" id="phoneError">Please enter a valid phone number (min 7 digits).</span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="model">Preferred Model *</label>
+                            <select id="model" required>
+                                <option value="">Select a model</option>
+                                <option value="M5 Competition">M5 Competition</option>
+                                <option value="3 Series">3 Series</option>
+                                <option value="X5 xDrive40d">X5 xDrive40d</option>
+                                <option value="i4 eDrive40">i4 eDrive40</option>
+                                <option value="iX xDrive50">iX xDrive50</option>
+                                <option value="760i xDrive">760i xDrive</option>
+                                <option value="X3 xDrive30e">X3 xDrive30e</option>
+                                <option value="330e">330e</option>
+                            </select>
+                            <span class="error-msg" id="modelError">Please select a model.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" required>
+                            <span class="error-msg" id="dateError">Please select a future date.</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">Additional Comments</label>
+                        <textarea id="comments" rows="4" placeholder="Any special requests or questions..."
+                            style="resize:vertical;"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width:100%; margin-top:var(--space-sm);">
+                        Submit Request
+                    </button>
+                </form>
+
+                <!-- Success Message -->
+                <div class="form-success" id="formSuccess">
+                    <div class="success-icon">✓</div>
+                    <h3>Request Submitted!</h3>
+                    <p>Thank you for your interest. Our team will contact you within 24 hours to confirm your test drive
+                        appointment.</p>
+                    <br>
+                    <a href="index.html" class="btn btn-outline">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo"><span class="logo-accent">B</span>MW</div>
+                    <p>The Ultimate Driving Machine. Experience luxury, performance, and innovation in every journey.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Models</h4>
+                    <a href="models.html">All Models</a>
+                    <a href="models.html">Sedans</a>
+                    <a href="models.html">SUVs</a>
+                    <a href="models.html">Electric</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Experience</h4>
+                    <a href="configurator.html">Build Your BMW</a>
+                    <a href="contact.html">Book a Test Drive</a>
+                    <a href="models.html">Compare Models</a>
+                    <a href="#">BMW Performance</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About BMW</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Sustainability</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 BMW. All rights reserved. This is a demo website.</span>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Instagram">ig</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

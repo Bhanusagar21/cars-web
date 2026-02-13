@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Configure your BMW M5 Competition. Choose colors, wheels, interior, and packages with live pricing.">
+    <title>Configurator — BMW</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-accent">B</span>MW
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="models.html">Models</a>
+                <a href="model.html">M5 Detail</a>
+                <a href="configurator.html" class="active">Configurator</a>
+                <a href="contact.html">Test Drive</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <a href="models.html">Models</a>
+                <span class="separator">/</span>
+                <span>Configurator</span>
+            </div>
+            <h1>Build Your BMW</h1>
+            <p>Customize every detail and see your dream car come to life.</p>
+        </div>
+    </div>
+
+    <!-- Configurator -->
+    <section class="section">
+        <div class="container">
+            <div class="config-layout">
+                <!-- Left: Preview -->
+                <div class="config-preview fade-in">
+                    <div class="config-preview-image">
+                        <img id="configCarImage"
+                            src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=960&q=80"
+                            alt="BMW M5 Configuration Preview">
+                    </div>
+                    <div style="text-align:center; margin-top:var(--space-sm);">
+                        <p style="color:var(--color-text-muted); font-size:var(--fs-small);">BMW M5 Competition · <span
+                                id="selectedColorName">Alpine White</span></p>
+                    </div>
+                </div>
+
+                <!-- Right: Options Panel -->
+                <div class="config-panel fade-in">
+                    <!-- Color Selection -->
+                    <div class="config-section">
+                        <h3>Exterior Color</h3>
+                        <p
+                            style="color:var(--color-text-muted); font-size:var(--fs-small); margin-bottom:var(--space-sm);">
+                            Select your preferred exterior finish.</p>
+                        <div class="color-options" id="colorOptions">
+                            <div class="color-swatch active" style="background:#F2F2F2;" data-color="Alpine White"
+                                data-price="0"
+                                data-img="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=960&q=80">
+                                <span class="color-name">Alpine White</span>
+                            </div>
+                            <div class="color-swatch" style="background:#1C1C1C;" data-color="Black Sapphire"
+                                data-price="0"
+                                data-img="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=960&q=80">
+                                <span class="color-name">Black Sapphire</span>
+                            </div>
+                            <div class="color-swatch" style="background:#1C69D4;" data-color="Marina Bay Blue"
+                                data-price="1950"
+                                data-img="https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=960&q=80">
+                                <span class="color-name">Marina Bay Blue</span>
+                            </div>
+                            <div class="color-swatch" style="background:#5C5C60;" data-color="Donington Grey"
+                                data-price="1950"
+                                data-img="https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?w=960&q=80">
+                                <span class="color-name">Donington Grey</span>
+                            </div>
+                            <div class="color-swatch" style="background:#7B1F1F;" data-color="Aventurin Red"
+                                data-price="2450"
+                                data-img="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?w=960&q=80">
+                                <span class="color-name">Aventurin Red</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wheels -->
+                    <div class="config-section">
+                        <h3>Wheels</h3>
+                        <div class="option-list" id="wheelOptions">
+                            <div class="option-item selected" data-option="wheels" data-label='19" M Light Alloy'
+                                data-price="0">
+                                <span class="option-label">19" M Light Alloy — Standard</span>
+                                <span class="option-price">Included</span>
+                            </div>
+                            <div class="option-item" data-option="wheels" data-label='20" M Double-spoke'
+                                data-price="1200">
+                                <span class="option-label">20" M Double-spoke Bicolor</span>
+                                <span class="option-price">+ $1,200</span>
+                            </div>
+                            <div class="option-item" data-option="wheels" data-label='20" M Forged' data-price="2800">
+                                <span class="option-label">20" M Forged (789M)</span>
+                                <span class="option-price">+ $2,800</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interior -->
+                    <div class="config-section">
+                        <h3>Interior Trim</h3>
+                        <div class="option-list" id="interiorOptions">
+                            <div class="option-item selected" data-option="interior" data-label="Black Merino Leather"
+                                data-price="0">
+                                <span class="option-label">Black Merino Leather</span>
+                                <span class="option-price">Included</span>
+                            </div>
+                            <div class="option-item" data-option="interior" data-label="Silverstone Merino"
+                                data-price="1500">
+                                <span class="option-label">Silverstone/Black Merino</span>
+                                <span class="option-price">+ $1,500</span>
+                            </div>
+                            <div class="option-item" data-option="interior" data-label="Cognac Merino Leather"
+                                data-price="1500">
+                                <span class="option-label">Cognac Merino Leather</span>
+                                <span class="option-price">+ $1,500</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Packages -->
+                    <div class="config-section">
+                        <h3>Packages & Add-ons</h3>
+                        <div class="option-list" id="packageOptions">
+                            <div class="option-item" data-option="package" data-label="M Driver's Package"
+                                data-price="2500">
+                                <label style="display:flex; align-items:center; gap:10px; cursor:pointer; width:100%;">
+                                    <input type="checkbox" class="package-check" value="2500"
+                                        style="width:18px; height:18px; accent-color:var(--color-accent);">
+                                    <span class="option-label">M Driver's Package (Top speed 190 mph)</span>
+                                </label>
+                                <span class="option-price">+ $2,500</span>
+                            </div>
+                            <div class="option-item" data-option="package" data-label="Executive Package"
+                                data-price="3400">
+                                <label style="display:flex; align-items:center; gap:10px; cursor:pointer; width:100%;">
+                                    <input type="checkbox" class="package-check" value="3400"
+                                        style="width:18px; height:18px; accent-color:var(--color-accent);">
+                                    <span class="option-label">Executive Package</span>
+                                </label>
+                                <span class="option-price">+ $3,400</span>
+                            </div>
+                            <div class="option-item" data-option="package" data-label="Carbon Fiber Exterior"
+                                data-price="4200">
+                                <label style="display:flex; align-items:center; gap:10px; cursor:pointer; width:100%;">
+                                    <input type="checkbox" class="package-check" value="4200"
+                                        style="width:18px; height:18px; accent-color:var(--color-accent);">
+                                    <span class="option-label">M Carbon Exterior Package</span>
+                                </label>
+                                <span class="option-price">+ $4,200</span>
+                            </div>
+                            <div class="option-item" data-option="package" data-label="Bowers & Wilkins Audio"
+                                data-price="3400">
+                                <label style="display:flex; align-items:center; gap:10px; cursor:pointer; width:100%;">
+                                    <input type="checkbox" class="package-check" value="3400"
+                                        style="width:18px; height:18px; accent-color:var(--color-accent);">
+                                    <span class="option-label">Bowers & Wilkins Diamond Surround</span>
+                                </label>
+                                <span class="option-price">+ $3,400</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Summary -->
+                    <div class="config-summary" id="configSummary">
+                        <h3>Your Configuration</h3>
+                        <div class="summary-line">
+                            <span class="label">Base Price (M5 Competition)</span>
+                            <span class="value">$112,900</span>
+                        </div>
+                        <div class="summary-line" id="summaryColor">
+                            <span class="label">Color: <span id="sumColorName">Alpine White</span></span>
+                            <span class="value" id="sumColorPrice">Included</span>
+                        </div>
+                        <div class="summary-line" id="summaryWheels">
+                            <span class="label">Wheels: <span id="sumWheelName">19" M Light Alloy</span></span>
+                            <span class="value" id="sumWheelPrice">Included</span>
+                        </div>
+                        <div class="summary-line" id="summaryInterior">
+                            <span class="label">Interior: <span id="sumInteriorName">Black Merino Leather</span></span>
+                            <span class="value" id="sumInteriorPrice">Included</span>
+                        </div>
+                        <div class="summary-line" id="summaryPackages">
+                            <span class="label">Packages</span>
+                            <span class="value" id="sumPackagesPrice">$0</span>
+                        </div>
+                        <div class="summary-total">
+                            <span class="label">Total Price</span>
+                            <span class="total-price" id="totalPrice">$112,900</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo"><span class="logo-accent">B</span>MW</div>
+                    <p>The Ultimate Driving Machine. Experience luxury, performance, and innovation in every journey.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Models</h4>
+                    <a href="models.html">All Models</a>
+                    <a href="models.html">Sedans</a>
+                    <a href="models.html">SUVs</a>
+                    <a href="models.html">Electric</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Experience</h4>
+                    <a href="configurator.html">Build Your BMW</a>
+                    <a href="contact.html">Book a Test Drive</a>
+                    <a href="models.html">Compare Models</a>
+                    <a href="#">BMW Performance</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About BMW</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Sustainability</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 BMW. All rights reserved. This is a demo website.</span>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Instagram">ig</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/configurator.js"></script>
+</body>
+
+</html>

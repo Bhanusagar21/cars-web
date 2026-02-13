@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the full BMW model lineup. Filter by fuel type to find your perfect driving machine.">
+    <title>All Models — BMW</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-accent">B</span>MW
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="models.html" class="active">Models</a>
+                <a href="model.html">M5 Detail</a>
+                <a href="configurator.html">Configurator</a>
+                <a href="contact.html">Test Drive</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>All Models</h1>
+            <span class="accent-line"></span>
+            <p>From high-performance sedans to all-electric SUVs, explore the full BMW lineup.</p>
+        </div>
+    </div>
+
+    <!-- Models Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <div style="display:flex; align-items:center; gap:12px;">
+                    <label for="fuelFilter">Filter by</label>
+                    <select class="filter-select" id="fuelFilter">
+                        <option value="all">All Fuel Types</option>
+                        <option value="petrol">Petrol</option>
+                        <option value="diesel">Diesel</option>
+                        <option value="electric">Electric</option>
+                        <option value="hybrid">Plug-in Hybrid</option>
+                    </select>
+                </div>
+                <span class="filter-count" id="filterCount">Showing 8 models</span>
+            </div>
+
+            <!-- Car Cards -->
+            <div class="card-grid stagger-children" id="modelsGrid">
+                <!-- 1. M5 Competition -->
+                <div class="car-card" data-fuel="petrol" data-price="112900">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=640&q=80"
+                            alt="BMW M5 Competition">
+                        <span class="car-card-badge">Petrol</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW M5 Competition</h3>
+                        <p class="tagline">4.4L V8 Twin-Turbo · 617 hp</p>
+                        <div class="car-card-footer">
+                            <div class="price">$112,900 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. 3 Series -->
+                <div class="car-card" data-fuel="petrol" data-price="46300">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=640&q=80"
+                            alt="BMW 3 Series">
+                        <span class="car-card-badge">Petrol</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW 3 Series</h3>
+                        <p class="tagline">2.0L Turbo · 255 hp</p>
+                        <div class="car-card-footer">
+                            <div class="price">$46,300 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. X5 M Sport -->
+                <div class="car-card" data-fuel="diesel" data-price="65200">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1619682817481-e994891cd1f6?w=640&q=80" alt="BMW X5">
+                        <span class="car-card-badge">Diesel</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW X5 xDrive40d</h3>
+                        <p class="tagline">3.0L Diesel · 340 hp</p>
+                        <div class="car-card-footer">
+                            <div class="price">$65,200 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. i4 eDrive -->
+                <div class="car-card" data-fuel="electric" data-price="57900">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1636866492883-a078014abef2?w=640&q=80" alt="BMW i4">
+                        <span class="car-card-badge">Electric</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW i4 eDrive40</h3>
+                        <p class="tagline">Electric · 335 hp · 300mi range</p>
+                        <div class="car-card-footer">
+                            <div class="price">$57,900 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. iX xDrive50 -->
+                <div class="car-card" data-fuel="electric" data-price="87100">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1669721773730-fe5fd1899f98?w=640&q=80" alt="BMW iX">
+                        <span class="car-card-badge">Electric</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW iX xDrive50</h3>
+                        <p class="tagline">Electric · 516 hp · 324mi range</p>
+                        <div class="car-card-footer">
+                            <div class="price">$87,100 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. 7 Series -->
+                <div class="car-card" data-fuel="petrol" data-price="96700">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?w=640&q=80"
+                            alt="BMW 7 Series">
+                        <span class="car-card-badge">Petrol</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW 760i xDrive</h3>
+                        <p class="tagline">4.4L V8 Twin-Turbo · 536 hp</p>
+                        <div class="car-card-footer">
+                            <div class="price">$96,700 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. X3 30e -->
+                <div class="car-card" data-fuel="hybrid" data-price="52800">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=640&q=80"
+                            alt="BMW X3 PHEV">
+                        <span class="car-card-badge">Hybrid</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW X3 xDrive30e</h3>
+                        <p class="tagline">Plug-in Hybrid · 288 hp</p>
+                        <div class="car-card-footer">
+                            <div class="price">$52,800 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. 330e -->
+                <div class="car-card" data-fuel="hybrid" data-price="48300">
+                    <div class="car-card-image">
+                        <img src="https://images.unsplash.com/photo-1617469767053-8648ef74e3e0?w=640&q=80"
+                            alt="BMW 330e">
+                        <span class="car-card-badge">Hybrid</span>
+                    </div>
+                    <div class="car-card-body">
+                        <h3>BMW 330e</h3>
+                        <p class="tagline">Plug-in Hybrid · 288 hp</p>
+                        <div class="car-card-footer">
+                            <div class="price">$48,300 <span>MSRP</span></div>
+                            <a href="model.html" class="btn-ghost">Details <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results -->
+            <div class="no-results" id="noResults" style="display:none;">
+                <h3>No models found</h3>
+                <p>Try adjusting your filter criteria.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo"><span class="logo-accent">B</span>MW</div>
+                    <p>The Ultimate Driving Machine. Experience luxury, performance, and innovation in every journey.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Models</h4>
+                    <a href="models.html">All Models</a>
+                    <a href="models.html">Sedans</a>
+                    <a href="models.html">SUVs</a>
+                    <a href="models.html">Electric</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Experience</h4>
+                    <a href="configurator.html">Build Your BMW</a>
+                    <a href="contact.html">Book a Test Drive</a>
+                    <a href="models.html">Compare Models</a>
+                    <a href="#">BMW Performance</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About BMW</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Sustainability</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 BMW. All rights reserved. This is a demo website.</span>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Instagram">ig</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BMW M5 Competition — explore specifications, gallery, and configure your dream car.">
+    <title>M5 Competition — BMW</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-accent">B</span>MW
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="models.html">Models</a>
+                <a href="model.html" class="active">M5 Detail</a>
+                <a href="configurator.html">Configurator</a>
+                <a href="contact.html">Test Drive</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <a href="models.html">Models</a>
+                <span class="separator">/</span>
+                <span>M5 Competition</span>
+            </div>
+            <h1>BMW M5 Competition</h1>
+            <p>The pinnacle of high-performance luxury sedans.</p>
+        </div>
+    </div>
+
+    <!-- Detail Section -->
+    <section class="section">
+        <div class="container">
+            <div class="detail-grid">
+                <!-- Left: Gallery -->
+                <div class="gallery fade-in" id="gallery">
+                    <div class="gallery-main">
+                        <img id="galleryMain" src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=960&q=80"
+                            alt="BMW M5 Competition Main">
+                    </div>
+                    <div class="gallery-thumbs">
+                        <div class="gallery-thumb active"
+                            data-img="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=960&q=80">
+                            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=200&q=60"
+                                alt="M5 Exterior">
+                        </div>
+                        <div class="gallery-thumb"
+                            data-img="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=960&q=80">
+                            <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=200&q=60"
+                                alt="M5 Side">
+                        </div>
+                        <div class="gallery-thumb"
+                            data-img="https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=960&q=80">
+                            <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=200&q=60"
+                                alt="M5 Interior">
+                        </div>
+                        <div class="gallery-thumb"
+                            data-img="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?w=960&q=80">
+                            <img src="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?w=200&q=60"
+                                alt="M5 Rear">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Info -->
+                <div class="detail-info fade-in">
+                    <h1>M5 Competition</h1>
+                    <p class="detail-tagline">4.4L V8 Twin-Turbo · M xDrive · 617 hp</p>
+                    <div class="detail-price">$112,900 <span>Starting MSRP</span></div>
+
+                    <div class="detail-actions">
+                        <a href="configurator.html" class="btn btn-primary">Configure Yours</a>
+                        <a href="contact.html" class="btn btn-outline">Book Test Drive</a>
+                    </div>
+
+                    <!-- Specs Table -->
+                    <h3 style="font-family:var(--font-heading); margin-bottom:var(--space-sm);">Specifications</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td>Engine</td>
+                            <td>4.4L V8 Twin-Turbo</td>
+                        </tr>
+                        <tr>
+                            <td>Power</td>
+                            <td>617 hp @ 6,000 rpm</td>
+                        </tr>
+                        <tr>
+                            <td>Torque</td>
+                            <td>553 lb-ft @ 1,800 rpm</td>
+                        </tr>
+                        <tr>
+                            <td>0–60 mph</td>
+                            <td>3.2 seconds</td>
+                        </tr>
+                        <tr>
+                            <td>Top Speed</td>
+                            <td>190 mph (w/ M Driver's Package)</td>
+                        </tr>
+                        <tr>
+                            <td>Transmission</td>
+                            <td>8-speed M Steptronic</td>
+                        </tr>
+                        <tr>
+                            <td>Drivetrain</td>
+                            <td>M xDrive (AWD)</td>
+                        </tr>
+                        <tr>
+                            <td>Fuel Economy</td>
+                            <td>15 / 21 mpg (city/hwy)</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>4,345 lbs</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo"><span class="logo-accent">B</span>MW</div>
+                    <p>The Ultimate Driving Machine. Experience luxury, performance, and innovation in every journey.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Models</h4>
+                    <a href="models.html">All Models</a>
+                    <a href="models.html">Sedans</a>
+                    <a href="models.html">SUVs</a>
+                    <a href="models.html">Electric</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Experience</h4>
+                    <a href="configurator.html">Build Your BMW</a>
+                    <a href="contact.html">Book a Test Drive</a>
+                    <a href="models.html">Compare Models</a>
+                    <a href="#">BMW Performance</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About BMW</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Sustainability</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 BMW. All rights reserved. This is a demo website.</span>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Instagram">ig</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
